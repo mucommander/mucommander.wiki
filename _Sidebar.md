@@ -1,4 +1,4 @@
-[[[images/mucommander.png|alt="muCommander Logo"|height=210px|width=210px]]](https://www.mucommander.com/)
+[[[https://raw.githubusercontent.com/mucommander/mucommander/master/mucommander-core/src/main/resources/images/mucommander/icon256_24.png|alt="muCommander Logo"|height=210px|width=210px]]](https://www.mucommander.com/)
 
 # muCommander
 
