@@ -3,7 +3,9 @@ In case of issues related to Security & Privacy settings on macOS, such as:
 - Inability to access the Downloads/Destkop/Documents folder
 - Inability to access removable volumes
 
-You may want to reset the Security & Privacy settings for muCommander.  
+You should first confirm that access to those folders has not been denied. You can do this by opening System Preferences, navigating to Security & Privacy -> Privacy -> Files and Folders and making sure all boxes under muCommander are checked. You will need to restart muCommander for the changes to apply.
+
+If that did not work, you may want to reset the Security & Privacy settings for muCommander.  
 In order to do that, you first need to make sure SIP is disabled.  
 The status of SIP can be checked with: `csrutil status`  
 If it is enabled, you'll need to restart the operating system and get into Recovery Mode (by pressing CMD+R on boot) and disable is with: `csrutil disable`  
