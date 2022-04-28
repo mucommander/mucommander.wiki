@@ -84,7 +84,9 @@ Before opening the .dmg, open terminal and run:
 
 `xattr -d com.apple.quarantine ~/Downloads/mu(c|C)ommander-*.dmg`
 
-If you have already opened the .dmg, use finder to eject/unmount the .dmg, run the xattr command, open the .dmg again and drag muCommander to applications (again).
+If you have already opened the .dmg, use finder to eject/unmount the .dmg, run the xattr command, open the .dmg again and drag muCommander to applications (again), or run this:
+
+`xattr -r -d com.apple.quarantine "/Applications/muCommander.app"`
 
 #### I'd like to help, what can I do?
 
