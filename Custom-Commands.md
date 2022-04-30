@@ -24,9 +24,9 @@ Your custom commands file should look something like:
     <command alias="Safari"  value="open -a Safari $f"/>
     <command alias="Mail"    value="open -a Mail $f"/>
     <command alias="Preview" value="open -a Preview $f"/>
-    <command alias="open"    value="open $f"            type="system"/>
-    <command alias="openFM"  value="open -R $f"  type="system" display="Finder"/>
-    <command alias="openURL" value="open $f"            type="system"/>
+    <command alias="open"    value="open $f"    type="system"/>
+    <command alias="openFM"  value="open -R $f" type="system" display="Finder"/>
+    <command alias="openURL" value="open $f"    type="system"/>
 </commands>
 ```
 
