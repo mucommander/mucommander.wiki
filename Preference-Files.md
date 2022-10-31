@@ -23,7 +23,6 @@ You'll find the following files in your customisation folder:
 **commands.xml** Stores all known muCommander custom commands.  
 **credentials.xml** Stores the various credentials (remote computer accounts) that you've asked muCommander to save.  
 **preferences.xml** Stores your general muCommander configuration.  
-**shell_history.xml** Stores the various commands you've executed in muCommander's built-in shell.  
 **toolbar.xml** Controls the layout and content of your toolbar.  
 **user_theme.xml** Stores the user defined theme.  
 
