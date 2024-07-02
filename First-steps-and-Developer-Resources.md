@@ -1,6 +1,6 @@
 0. Be or get familiar with:
   - [OSGi and Felix](https://en.wikipedia.org/wiki/Apache_Felix)
-  - [Swing](https://en.wikipedia.org/wiki/Swing_(Java)
+  - [Swing](https://en.wikipedia.org/wiki/Swing_(Java))
   - [Gradle](https://en.wikipedia.org/wiki/Gradle)
 
 1. Clone muCommander repository
