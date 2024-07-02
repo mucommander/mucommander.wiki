@@ -23,17 +23,17 @@ The creation of an EXE portable file for Windows:
 ./gradlew clean portable
 ```
 
-The creation of a TGZ distribution for Linux/Unix (produced in build/distributions):
+The creation of TGZ distribution for Linux/Unix (produced in build/distributions):
 ```
 ./gradlew clean tgz
 ```
 
-The creation of an RPM distribution for Red Hat Linux flavors:
+The creation of RPM distribution for Red Hat Linux flavors:
 ```
 ./gradlew clean rpm
 ```
 
-The creation of an DEB distribution for Debian Linux flavors:
+The creation of DEB distribution for Debian Linux flavors:
 ```
 ./gradlew clean deb
 ```
