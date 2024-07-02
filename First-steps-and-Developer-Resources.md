@@ -25,7 +25,7 @@ git submodule update --init --remote --recursive
 ```
 git pull --rebase upstream master
 ```
-  - if 'jre' submodule was changed in main (upstream) repo, run:
+  - if `jre` submodule was changed in main (upstream) repo, run:
 ```
 git submodule update --recursive --remote
 ```
