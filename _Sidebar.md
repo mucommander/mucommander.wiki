@@ -18,7 +18,6 @@
 - [[Background jobs]]
 - [[Folder auto refresh]]
 - [[Packaging]]
-- [[Webstart packaging]]
 
 # Help
 
