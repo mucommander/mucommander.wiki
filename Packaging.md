@@ -18,7 +18,7 @@ The creation of an EXE file for Windows (produced in build/launch4j):
 ./gradlew clean createExe
 ```
 
-The creation of an EXE portable file for Windows:
+The creation of a portable package with .exe and .sh:
 ```
 ./gradlew clean portable
 ```
