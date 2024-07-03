@@ -1,3 +1,5 @@
+# DEPRECATED 
+
 This page explains how to generate a Webstart packaging of muCommander.  
 
 #### Generate shadow-jar
