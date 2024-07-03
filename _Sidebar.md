@@ -13,7 +13,7 @@
 
 # Developers
 
-- [[Developer Resources]]
+- [[First steps and Developer Resources]]
 - [[Debug from IntelliJ]]
 - [[Background jobs]]
 - [[Folder auto refresh]]
