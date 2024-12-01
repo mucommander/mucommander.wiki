@@ -1,8 +1,7 @@
 If muCommander is useful to you, please consider making a donation, even a small one! This application is free and intends to remain so, please support it if you can.
 
-Click on the following button to donate, this will take you to Flattr:  
-  
-<a href="https://flattr.com/submit/auto?fid=q26vzp&url=http%3A%2F%2Fwww.mucommander.com" target="_blank"><img src="http://button.flattr.com/flattr-badge-large.png" alt="Flattr this" title="Flattr this" border="0"></a>
+Click on the following [link](https://github.com/sponsors/mucommander) to donate via GitHub.
+
 
 ## List of donators
 
