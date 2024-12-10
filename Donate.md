@@ -2,10 +2,13 @@ If muCommander is useful to you, please consider making a donation, even a small
 
 Click on the following [link](https://github.com/sponsors/mucommander) to donate via GitHub.
 
-
 ## List of donators
 
-Thanks go to everyone who generously donated to the project:
+Thanks go to everyone who generously donated to the project!
+
+Active and past donators who made a donation via GitHub are listed in [the sponsors page](https://github.com/sponsors/mucommander).
+
+Past donators who donated via a previously used donation platform:
 * Matthias Berberich (Germany)
 * Robert Sparkman (USA)
 * Walter Schmidt (Germany)
@@ -71,4 +74,3 @@ Thanks go to everyone who generously donated to the project:
 * Torsten Bohr (Germany)
 * Mika Kujanpää (Finland)
 * Alexander Tetzlaff (Germany)
-* Your name here ;)
