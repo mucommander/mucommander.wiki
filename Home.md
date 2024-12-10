@@ -9,7 +9,7 @@ If you're looking to download muCommander, head over to the [main site](https://
 If you're a muCommander user and would like to learn more about it, the following sections are a good start:
 
 * [Frequently Asked Questions](https://github.com/mucommander/mucommander/wiki/FAQ), for a list of common questions.
-* [Gitter](https://gitter.im/mucommander/Lobby), another way to get in touch with users and developers.
+* [GitHub Discussions](https://github.com/mucommander/mucommander/discussions), another way to get in touch with users and developers.
 * [Issues](https://github.com/mucommander/mucommander/issues), to report an bug or submit a new feature request.
 
 ## Contributors
